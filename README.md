@@ -190,20 +190,7 @@ Benefits:
 - lower cost
 - better focus
 
-## Repo structure
 
-```text
-.
-├── README.md
-├── LICENSE
-├── skills/
-│   └── token-saver/
-│       ├── SKILL.md
-│       └── SKILL_LITE.md
-└── docs/
-    ├── BENCHMARK.md
-    └── token_saver_benchmark.csv
-```
 
 ## Benchmark methodology
 
@@ -232,6 +219,3 @@ This skill does not magically reduce every request by 90%+. The biggest savings 
 
 When the context is already minimal, savings will be smaller.
 
-## License
-
-MIT License. See `LICENSE`.
